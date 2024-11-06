@@ -30,3 +30,5 @@ storybook-static
 test-results/
 dump.rdb
 .tinyb
+config.bat
+node_modules
